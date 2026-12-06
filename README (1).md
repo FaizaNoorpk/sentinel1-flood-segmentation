@@ -55,8 +55,5 @@ Untested possibilities: vegetation in water, mixed pixels, speckle, label errors
 ## How to run
 Use Google Colab with a GPU. Run the commands at the top of `flood_unet.py` in one cell (without the leading `#`), then the rest of the script in another. For the VH-only version, set `BANDS = [1]` as described in the notebook.
 
-## AI use
-The code, the analysis steps and the draft of this README came from Claude (an AI assistant). I ran the experiments and the failure-case checks. I am still learning remote sensing.
-
 ## Reference
 Bonafilia, D., Tellman, B., Anderson, T., Issenberg, E. (2020). Sen1Floods11: a georeferenced dataset to train and test deep learning flood algorithms for Sentinel-1. CVPR Workshops.
